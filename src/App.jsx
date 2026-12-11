@@ -624,7 +624,7 @@ saveLeadToGoogleSheet({
   mobile: mobileNumber,
   problemAndUtr: problemAndUtr,
   caseTier: selectedTierId,
-  amount: selectedAmount,
+  amount: selectedTier.price,
   paymentStatus: "paid",
   razorpayPaymentId: paymentId,
 });
