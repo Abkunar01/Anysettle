@@ -20,7 +20,7 @@ import {
 // Configuration Constants
 const SUPPORT_WHATSAPP_NUMBER = '919470251943'; // Replace with live anysettle support WhatsApp number
 const RAZORPAY_KEY_ID = 'rzp_live_UAcTyhJq4KTajg';
-const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzGS5MHjAgB2fNQC9-oLxuD7LP0LQm-z75hsM6ynBXiSWkOH_AcAYwlHU_vyyuppy_UBw/exec";
+const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbyPMzHhne3O7akmWU2mqsABgqxdHf7-cScI8rCDIUMaJzX66z0WaRIWsYPSLj-W283YOg/exec";
 
 const saveLeadToGoogleSheet = async (payload) => {
   if (!GOOGLE_SHEET_WEBHOOK_URL || GOOGLE_SHEET_WEBHOOK_URL.includes("YAHAN_APNA")) {
